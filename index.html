@@ -18,6 +18,7 @@
   .grp { display: flex; align-items: center; gap: 8px; }
   #wrap { position: relative; }
   #hint { display: none; }
+  #ver { position: absolute; right: 4px; bottom: 2px; font-size: 9px; color: #7a8a92; background: rgba(255,255,255,.8); padding: 0 3px; border-radius: 2px; pointer-events: none; z-index: 5; }
   body.compact #bar, body.compact #note { display: none; }
   body.medium #note { display: none; }
   body.medium #bar { padding: 4px 8px; gap: 4px 10px; font-size: 12px; }
@@ -43,6 +44,7 @@
     <span id="count" aria-live="polite"></span>
   </div>
   <div id="plot" role="img" aria-label="Interactive 3D UMAP of male terminalia cells at 48 hours after puparium formation"></div>
+  <div id="ver">v3 2026-12-10</div>
   <div id="hint">Use "Full screen" above to explore</div>
   <div id="note">Male terminalia single-cell data, 48 h APF (Yanku et al. 2026, bioRxiv). 3D UMAP computed from the first 20 PCs of the integrated object. Drag to rotate, scroll to zoom, click a legend entry to hide a cell type. Cell-type names follow the annotation of the source study. Male terminalia only.</div>
 </div>
