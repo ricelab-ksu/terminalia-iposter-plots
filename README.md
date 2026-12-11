@@ -5,7 +5,7 @@ This repository holds one interactive plot. An iPoster page shows it in an ifram
 ## What the plot shows
 
 - Single-cell data from male *Drosophila* terminalia at 48 h after puparium formation (APF).
-- Source: Yanku et al. (2026), bioRxiv preprint. The authors gave permission to show their data.
+- Source: Yanku et al. (2026), bioRxiv preprint.
 - The plot is a 3D UMAP. It uses the first 20 principal components of the integrated object.
 - The default view shows *D. melanogaster* cells. A switch also shows *D. simulans* cells.
 - You can color cells by cell type, by species, or by the expression of ten marker genes.
